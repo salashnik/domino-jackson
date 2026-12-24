@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.dominokit</groupId>
         <artifactId>domino-jackson-parent</artifactId>
-        <version>HEAD-SNAPSHOT</version>
+        <version>1.0.6-eua.2</version>
     </parent>
     <artifactId>domino-jackson-teavm</artifactId>
     <description>TeaVM runtime adapter for generated Domino Jackson mappers</description>

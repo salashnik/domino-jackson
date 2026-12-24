@@ -5,7 +5,7 @@
 
     <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson-parent</artifactId>
-    <version>HEAD-SNAPSHOT</version>
+    <version>1.0.6-eua.2</version>
     <packaging>pom</packaging>
 
     <name>domino-jackson-parent</name>
@@ -288,7 +288,8 @@
                 <artifactId>maven-deploy-plugin</artifactId>
                 <version>${maven.deploy.plugin}</version>
                 <configuration>
-                    <skip>true</skip>
+                    <!-- eua: публикуем в свой репозиторий через -DaltDeploymentRepository -->
+                    <skip>false</skip>
                 </configuration>
             </plugin>
             <plugin>
