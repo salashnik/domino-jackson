@@ -5,7 +5,7 @@
 
     <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson-parent</artifactId>
-    <version>1.0.6-eua.3</version>
+    <version>1.0.6-eua.4</version>
     <packaging>pom</packaging>
 
     <name>domino-jackson-parent</name>
